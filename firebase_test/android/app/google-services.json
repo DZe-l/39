@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "508742888005",
+    "firebase_url": "https://fir-test-d1a6d-default-rtdb.firebaseio.com",
+    "project_id": "fir-test-d1a6d",
+    "storage_bucket": "fir-test-d1a6d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:508742888005:android:d2d407c5b32dc4d49d912c",
+        "android_client_info": {
+          "package_name": "com.example.firebase_test"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDxzLRXrZ1tUB57ruAcDiU0z8Qx04la754"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
